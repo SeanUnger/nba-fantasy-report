@@ -1,6 +1,6 @@
 {
-  "last_run_pt": "2026-11-28T14:10:00-08:00",
-  "run_label": "2pm",
+  "last_run_pt": "2026-11-28T15:15:00-08:00",
+  "run_label": "3pm",
   "items": {
     "precious-achiuwa": {
       "player": "Precious Achiuwa",
@@ -1760,30 +1760,25 @@
       "kind": "injury",
       "player": "Josh Hart",
       "team": "NYK",
-      "injury": "shoulder",
-      "status": "probable",
-      "status_note": "Upgraded to probable Wed vs CLE",
+      "injury": "calf",
+      "status": "questionable",
+      "status_note": "Q Sun vs ATL; Anunoby, McBride, Clarkson also Q; Drummond out",
       "beneficiaries": [
         {
-          "player": "Pacome Dadiet",
+          "player": "Landry Shamet",
           "verdict": "Speculative add",
-          "summary": "Wing minutes with Anunoby/Clarkson out"
+          "summary": "Starting wing minutes"
         },
         {
-          "player": "Mohamed Diawara",
+          "player": "Pacome Dadiet",
           "verdict": "Watch",
-          "summary": ""
-        },
-        {
-          "player": "Tyler Kolek",
-          "verdict": "Watch",
-          "summary": ""
+          "summary": "wing depth"
         }
       ],
       "first_seen_pt": "2026-11-24T14:15:00-08:00",
-      "last_updated_pt": "2026-11-24T14:15:00-08:00",
-      "last_notified_pt": "2026-11-24T14:15:00-08:00",
-      "notified_for": "status questionable; Dadiet Speculative add"
+      "last_updated_pt": "2026-11-28T15:15:00-08:00",
+      "last_notified_pt": "2026-11-28T15:15:00-08:00",
+      "notified_for": "status questionable; Shamet Speculative add"
     },
     "injury:jalen-brunson": {
       "kind": "injury",
@@ -2160,8 +2155,8 @@
       "player": "Anthony Davis",
       "team": "WAS",
       "injury": "illness",
-      "status": "questionable",
-      "status_note": "Q Sat vs ORL",
+      "status": "out",
+      "status_note": "Ruled out Sat vs ORL (illness); first listed Q",
       "beneficiaries": [
         {
           "player": "Tristan Vukcevic",
@@ -2170,9 +2165,9 @@
         }
       ],
       "first_seen_pt": "2026-11-28T13:35:00-08:00",
-      "last_updated_pt": "2026-11-28T13:35:00-08:00",
-      "last_notified_pt": "2026-11-28T13:35:00-08:00",
-      "notified_for": "status questionable; Vukcevic Speculative add"
+      "last_updated_pt": "2026-11-28T15:15:00-08:00",
+      "last_notified_pt": "2026-11-28T15:15:00-08:00",
+      "notified_for": "status out Sat; Vukcevic Speculative add"
     },
     "injury:anthony-black": {
       "kind": "injury",
@@ -2192,6 +2187,30 @@
       "last_updated_pt": "2026-11-28T13:35:00-08:00",
       "last_notified_pt": null,
       "notified_for": null
+    },
+    "injury:immanuel-quickley": {
+      "kind": "injury",
+      "player": "Immanuel Quickley",
+      "team": "TOR",
+      "injury": "foot",
+      "status": "questionable",
+      "status_note": "Q Sun at DEN",
+      "beneficiaries": [
+        {
+          "player": "Jamal Shead",
+          "verdict": "Speculative add",
+          "summary": "Lead guard minutes"
+        },
+        {
+          "player": "Jaden Bradley",
+          "verdict": "Watch",
+          "summary": "guard depth"
+        }
+      ],
+      "first_seen_pt": "2026-11-28T15:15:00-08:00",
+      "last_updated_pt": "2026-11-28T15:15:00-08:00",
+      "last_notified_pt": "2026-11-28T15:15:00-08:00",
+      "notified_for": "status questionable; Shead Speculative add"
     }
   },
   "drop_watch": [
