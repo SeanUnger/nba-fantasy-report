@@ -1,6 +1,6 @@
 {
- "last_run_pt": "2026-11-28T12:25:00-08:00",
- "run_label": "12pm",
+ "last_run_pt": "2026-11-28T13:35:00-08:00",
+ "run_label": "1pm",
  "items": {
   "precious-achiuwa": {
    "player": "Precious Achiuwa",
@@ -2152,6 +2152,44 @@
    "kind": "injury",
    "first_seen_pt": "2026-11-28T12:25:00-08:00",
    "last_updated_pt": "2026-11-28T12:25:00-08:00",
+   "last_notified_pt": null,
+   "notified_for": null
+  },
+  "injury:anthony-davis": {
+   "kind": "injury",
+   "player": "Anthony Davis",
+   "team": "WAS",
+   "injury": "illness",
+   "status": "questionable",
+   "status_note": "Q Sat vs ORL",
+   "beneficiaries": [
+    {
+     "player": "Tristan Vukcevic",
+     "verdict": "Speculative add",
+     "summary": "Backup big; only if Davis ruled out"
+    }
+   ],
+   "first_seen_pt": "2026-11-28T13:35:00-08:00",
+   "last_updated_pt": "2026-11-28T13:35:00-08:00",
+   "last_notified_pt": "2026-11-28T13:35:00-08:00",
+   "notified_for": "status questionable; Vukcevic Speculative add"
+  },
+  "injury:anthony-black": {
+   "kind": "injury",
+   "player": "Anthony Black",
+   "team": "ORL",
+   "injury": "back",
+   "status": "out",
+   "status_note": "Out Sat at WAS",
+   "beneficiaries": [
+    {
+     "player": "Kevin Porter Jr.",
+     "verdict": "Speculative add",
+     "summary": "Guard minutes; one-night stream"
+    }
+   ],
+   "first_seen_pt": "2026-11-28T13:35:00-08:00",
+   "last_updated_pt": "2026-11-28T13:35:00-08:00",
    "last_notified_pt": null,
    "notified_for": null
   }
