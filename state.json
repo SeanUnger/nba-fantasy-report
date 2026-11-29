@@ -1,6 +1,6 @@
 {
- "last_run_pt": "2026-11-28T17:15:00-08:00",
- "run_label": "5pm",
+ "last_run_pt": "2026-11-28T18:15:00-08:00",
+ "run_label": "6pm",
  "items": {
   "precious-achiuwa": {
    "player": "Precious Achiuwa",
@@ -1954,7 +1954,7 @@
     }
    ],
    "first_seen_pt": "2026-11-27T11:10:00-08:00",
-   "last_updated_pt": "2026-11-28T17:15:00-08:00",
+   "last_updated_pt": "2026-11-28T18:15:00-08:00",
    "last_notified_pt": null,
    "notified_for": null
   },
@@ -2216,6 +2216,30 @@
    "last_updated_pt": "2026-11-28T15:15:00-08:00",
    "last_notified_pt": "2026-11-28T15:15:00-08:00",
    "notified_for": "status questionable; Shead Speculative add"
+  },
+  "injury:ja-morant": {
+   "kind": "injury",
+   "player": "Ja Morant",
+   "team": "POR",
+   "injury": "hamstring",
+   "status": "questionable",
+   "status_note": "Q Sun vs NOP; unlikely to play; Lillard also out",
+   "beneficiaries": [
+    {
+     "player": "Scoot Henderson",
+     "verdict": "Speculative add",
+     "summary": "Guard minutes with Morant/Lillard out"
+    },
+    {
+     "player": "Vit Krejci",
+     "verdict": "Watch",
+     "summary": "Bench guard run"
+    }
+   ],
+   "first_seen_pt": "2026-11-28T18:15:00-08:00",
+   "last_updated_pt": "2026-11-28T18:15:00-08:00",
+   "last_notified_pt": "2026-11-28T18:15:00-08:00",
+   "notified_for": "status questionable; Henderson Speculative add"
   }
  },
  "drop_watch": [
@@ -2239,6 +2263,7 @@
   "Mo Bamba (Hayes back, Nurkic debut)"
  ],
  "injury_watch": [
+  "Rudy Gobert (MIN, foot) Q Sun; Beringer starts if out \u00b7 Zach LaVine (SAC, knee) Q Sun; Black/Sharp/Monk",
   "Collin Murray-Boyles (TOR, knee, Q Sun vs DEN); Ja'Kobe Walter (TOR, quad, Q Sun vs DEN)",
   "Caleb Martin (DAL, ankle, left Fri vs PHX); Ja'Kobe Walter (TOR, quad contusion, left Fri vs BKN) \u2014 no clear pickups",
   "Moritz Wagner (BKN, knee, left Wed after 4 min; Grant Nelson)",
