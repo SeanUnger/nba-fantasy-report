@@ -1,6 +1,6 @@
 {
- "last_run_pt": "2026-11-28T19:15:00-08:00",
- "run_label": "7pm",
+ "last_run_pt": "2026-11-28T20:15:00-08:00",
+ "run_label": "8pm",
  "items": {
   "precious-achiuwa": {
    "player": "Precious Achiuwa",
@@ -1265,12 +1265,12 @@
    "team": "MIL",
    "injury": "leg/knee",
    "status": "left-game",
-   "status_note": "Left Sat vs OKC in Q3 after collision; no timeline",
+   "status_note": "Left Sat vs OKC in Q3; sprained right knee, day-to-day; update before Mon vs SAS",
    "beneficiaries": [
     {
      "player": "Kel'el Ware",
      "verdict": "Speculative add",
-     "summary": "Starts at C; 28+ min, reb/blk"
+     "summary": "Starts at C; 28+ min, reb/blk; scored 30/13 in 31 min Sat"
     },
     {
      "player": "Jericho Sims",
